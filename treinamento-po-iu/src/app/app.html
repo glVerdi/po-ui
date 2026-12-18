@@ -1,0 +1,54 @@
+<!-- Design da página --> 
+<div class="po-wrapper">
+  <po-toolbar p-title="po-toolbar"></po-toolbar>
+
+  <po-menu [p-menus]="menus"[p-collapsed]="true"[p-filter]="true" p-logo="https://via.placeholder.com/1092" p-logo-alt="Logo da empresa Consulta"></po-menu>
+
+  <po-page-default p-title="página padrão">
+    <router-outlet></router-outlet>
+
+    <div style="display: flex; align-items: center; gap: 8px;">
+
+    <po-button 
+      p-label ="Botão 01" 
+    ></po-button>
+
+    <po-button 
+      p-label ="Botão 02" 
+      [p-loading] ="true"
+    ></po-button>
+
+    <po-button 
+      p-label ="Botão 03" 
+      p-icon="an an-check"
+    ></po-button>
+
+    <po-button 
+      p-label ="Botão 04" 
+      p-kind="tertiary"
+    ></po-button>
+
+    <po-button 
+      p-label ="Botão 05" 
+      [p-danger]="true"
+    ></po-button>
+
+    <po-button 
+      p-icon="an an-check"
+      p-kind="tertiary"
+    ></po-button>
+
+    <po-button 
+      [p-disabled] ="true"
+      p-label ="Botão 07"
+    ></po-button>
+    </div> 
+
+    "<po-chart
+    [p-series] = "series"
+    (p-series-click) ="clicouEmUmaSerie($event)"
+    (p-series-hover) ="escorregouEmUmaSerie($event)"
+    
+    ></po-chart>
+  </po-page-default>
+</div>
